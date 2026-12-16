@@ -1,0 +1,12 @@
+# Render Blueprint. Point Render at this repo and it reads this file.
+# Free instance type: the service sleeps when idle, so the first visit after a
+# quiet spell takes a few seconds to wake up.
+services:
+  - type: web
+    name: registration-form
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /

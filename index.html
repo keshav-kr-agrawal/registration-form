@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Register</title>
+  <meta name="description" content="Registration form demo">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="card">
+      <p class="eyebrow">Registration</p>
+      <h1>Save your seat</h1>
+      <p class="lede">Four details and you are in. It takes about thirty seconds.</p>
+
+      <form id="registration-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98765 43210">
+        </div>
+
+        <div class="field">
+          <label for="college">College</label>
+          <input id="college" name="college" type="text" autocomplete="organization" required placeholder="Your institution">
+        </div>
+
+        <button class="button" type="submit">Register</button>
+        <p class="fineprint">Demo only. Nothing will be sent or saved.</p>
+      </form>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
